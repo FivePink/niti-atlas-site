@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /assets/*.pdf$
+Disallow: /source-archive/
+Disallow: /data/raw/
+
+Sitemap: https://fivepink.github.io/niti-atlas-site/sitemap.xml
