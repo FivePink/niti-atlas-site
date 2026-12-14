@@ -5025,7 +5025,6 @@
           "name": "Tia Tornado Gold",
           "deep": false,
           "image": {
-            "src": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_Tornado_Series/tornedo%20gold%20file.png",
             "origin": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_Tornado_Series/tornedo%20gold%20file.png",
             "kind": "official_image"
           }
@@ -5039,7 +5038,6 @@
           "name": "Tia Premium Blue",
           "deep": false,
           "image": {
-            "src": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_Premium_Series/premium%20blue.png",
             "origin": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_Premium_Series/premium%20blue.png",
             "kind": "official_image"
           }
@@ -5059,7 +5057,6 @@
           "name": "Tia ChromaFlex Emerald",
           "deep": false,
           "image": {
-            "src": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_ChromaFlex_Series/chromaflex.png",
             "origin": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_ChromaFlex_Series/chromaflex.png",
             "kind": "official_image"
           }
@@ -5067,7 +5064,6 @@
       ],
       "image": {
         "kind": "remote",
-        "src": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_ChromaFlex_Series/chromaflex.png",
         "origin": "https://tiadent.com/WebData/Imgs/Tia_Rotary_Files/Tia_ChromaFlex_Series/chromaflex.png"
       }
     },
