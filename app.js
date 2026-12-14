@@ -32,7 +32,8 @@
     if (img?.kind === "local" || img?.kind === "remote") {
       const name = item.name || item.display_name || "";
       const origin = img.origin || img.src;
-      return `<img src="${esc(img.src)}" alt="${esc(name)} 官方产品图" title="图片来源：${esc(origin)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+      const label = img.note ? "同系列代表图" : "官方产品图";
+      return `<img src="${esc(img.src)}" alt="${esc(name)} ${esc(label)}" title="${esc(img.note || `图片来源：${origin}`)}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
         <span class="monogram" style="display:none"><strong>暂无图片</strong><small>${esc(name.slice(0, 2).toUpperCase())}</small></span>`;
     }
     const name = item.display_name || item.name || "";
