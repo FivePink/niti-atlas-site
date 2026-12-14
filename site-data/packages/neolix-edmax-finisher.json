@@ -1,0 +1,3808 @@
+{
+  "schema_version": "site2-1.0",
+  "package": {
+    "package_id": "neolix-edmax-finisher",
+    "manufacturer_key": "neolix",
+    "product": "EDMax Finisher",
+    "updated_at": "2026-12-02T06:08:05.386476+00:00",
+    "review_status": "review_required",
+    "product_line": {
+      "fact_id": "fact.identity.product-line.neolix-edmax-finisher",
+      "value": "unknown",
+      "label": "NEOLIX",
+      "status": "known",
+      "source_url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+      "locator": "official source"
+    },
+    "sources": [
+      {
+        "source_id": "src-neolix-edmax-finisher-page",
+        "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+        "title": "EDMax Finisher official product page",
+        "kind": "official_page",
+        "kind_label": "官方产品页"
+      },
+      {
+        "source_id": "src-neolix-edmax-finisher-image",
+        "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+        "title": "EDMax Finisher official product image",
+        "kind": "official_image",
+        "kind_label": "官方图片"
+      },
+      {
+        "source_id": "src-neolix-edmax-finisher-productlist",
+        "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+        "title": "NEOLIX official product list",
+        "kind": "official_document",
+        "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+        "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+        "kind_label": "官方文档"
+      },
+      {
+        "source_id": "src-neolix-edmax-finisher-brochure",
+        "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+        "title": "NEOLIX official brochure EN",
+        "kind": "official_document",
+        "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+        "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+        "kind_label": "官方文档"
+      }
+    ],
+    "assets": [
+      {
+        "asset_id": "asset-page.neolix-edmax-finisher",
+        "type": "official_page",
+        "title": "EDMax Finisher official product page",
+        "source_id": "src-neolix-edmax-finisher-page",
+        "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+        "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+        "locator": "official product page",
+        "status": "retrieved",
+        "retrieved_at": "2026-12-02",
+        "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+        "source_url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+        "source_title": "EDMax Finisher official product page",
+        "source_kind": "official_page",
+        "source_kind_label": "官方产品页"
+      },
+      {
+        "asset_id": "asset-image.neolix-edmax-finisher",
+        "type": "product_image",
+        "title": "EDMax Finisher official product image",
+        "source_id": "src-neolix-edmax-finisher-image",
+        "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+        "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+        "locator": "official product image",
+        "status": "known",
+        "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+        "source_url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+        "source_title": "EDMax Finisher official product image",
+        "source_kind": "official_image",
+        "source_kind_label": "官方图片",
+        "local_url": "assets/edmax-finisher-product.jpg"
+      },
+      {
+        "asset_id": "asset-productlist.neolix-edmax-finisher",
+        "type": "official_document",
+        "title": "NEOLIX official product list",
+        "source_id": "src-neolix-edmax-finisher-productlist",
+        "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+        "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+        "locator": "official product list",
+        "status": "retrieved",
+        "retrieved_at": "2026-12-02",
+        "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+        "source_url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+        "source_title": "NEOLIX official product list",
+        "source_kind": "official_document",
+        "source_kind_label": "官方文档",
+        "local_url": "assets/ListeEDMax.pdf"
+      },
+      {
+        "asset_id": "asset-brochure.neolix-edmax-finisher",
+        "type": "official_document",
+        "title": "NEOLIX official brochure EN",
+        "source_id": "src-neolix-edmax-finisher-brochure",
+        "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+        "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+        "locator": "official brochure",
+        "status": "retrieved",
+        "retrieved_at": "2026-12-02",
+        "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+        "source_url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+        "source_title": "NEOLIX official brochure EN",
+        "source_kind": "official_document",
+        "source_kind_label": "官方文档",
+        "local_url": "assets/BrochureEDMax_EN.pdf"
+      }
+    ],
+    "facts": [
+      {
+        "fact_id": "fact.identity.product-line.neolix-edmax-finisher",
+        "section": "identity",
+        "label": "产品线归属",
+        "value": "NEOLIX",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_line",
+        "legacy_section": "identity",
+        "subject_id": "line.neolix",
+        "scope_type": "product_line",
+        "applies_to": [
+          "line.neolix"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_line",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+        "section": "identity",
+        "label": "身份综合记录",
+        "value": "NEOLIX SAS 的 EDMax Finisher，官方产品页、产品清单和 Brochure 可追溯。",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "identity",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.design_intent.neolix-edmax-finisher",
+        "section": "design_intent",
+        "label": "设计目的",
+        "value": "官方定位为完成锉：30/.04 与 40/.04 用于大根管的最终完成。",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "design_intent",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+        "section": "motion_parameters",
+        "label": "运动与参数",
+        "value": "连续旋转；500 rpm；扭矩上限 1.5 N·cm",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "motion_parameters",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.geometry.neolix-edmax-finisher",
+        "section": "geometry",
+        "label": "几何形态",
+        "value": "30/.04、40/.04；长度 21/25/31 mm；非矩形可变平行四边形截面",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "geometry",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.material.neolix-edmax-finisher",
+        "section": "material",
+        "label": "材料",
+        "value": "镍钛合金",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "material",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+        "section": "manufacturing",
+        "label": "制造工艺",
+        "value": "EDM 电火花加工；劈裂刃概念",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "manufacturing",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+        "section": "clinical_sequence",
+        "label": "临床序列",
+        "value": "冠向下；轻啄和壁刷动作；持续冲洗；遇阻力停止。",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "clinical_sequence",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+        "section": "manufacturing",
+        "label": "法规身份",
+        "value": "CE 0459；Class IIa 医疗器械；NEOLIX SAS 为法定制造商。",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          },
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "manufacturing",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+        "section": "performance_evidence",
+        "label": "厂家性能宣称",
+        "value": "官方 Brochure 宣称高抗折、高切削效率、保持根管解剖、抗螺丝效应、优异柔韧性；这些是厂家宣称，未升级为独立性能结论。",
+        "status": "known",
+        "evidence_type": "manufacturer_claim",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-brochure",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+            "title": "NEOLIX official brochure EN",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "performance_evidence",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.market.neolix-edmax-finisher",
+        "section": "market",
+        "label": "中国状态",
+        "value": "NEOLIX 官方店面向欧盟销售；中国大陆注册、在售和代理商未核验。",
+        "status": "unknown",
+        "evidence_type": "unknown_gap",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-page",
+            "locator": "official source",
+            "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+            "title": "EDMax Finisher official product page",
+            "kind": "official_page",
+            "kind_label": "官方产品页"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_family",
+        "legacy_section": "market",
+        "subject_id": "family.neolix-edmax-finisher",
+        "scope_type": "product_family",
+        "applies_to": [
+          "family.neolix-edmax-finisher"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_family",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l21-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=21mm；market SKUs=NXE 03 010 02 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l21-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-30-04-30-4-l21-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-02-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 010 02 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-02-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-010-02-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l25-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=25mm；market SKUs=NXE 03 010 01 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l25-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-30-04-30-4-l25-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-01-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 010 01 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-01-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-010-01-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l31-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=31mm；market SKUs=NXE 03 010 03 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l31-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-30-04-30-4-l31-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-03-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 010 03 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-03-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-010-03-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l21-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=21mm；market SKUs=NXE 03 006 02 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l21-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-40-04-40-4-l21-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-02-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 006 02 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-02-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-006-02-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l25-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=25mm；market SKUs=NXE 03 006 01 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l25-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-40-04-40-4-l25-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-01-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 006 01 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-01-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-006-01-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l31-global",
+        "section": "variants",
+        "label": "精确器械身份",
+        "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=31mm；market SKUs=NXE 03 006 03 004（4 支/板）",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list row",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "product_variant",
+        "legacy_section": "variants",
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l31-global",
+        "scope_type": "product_variant",
+        "applies_to": [
+          "variant.neolix-finisher-40-04-40-4-l31-global"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "product_variant",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      },
+      {
+        "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-03-004",
+        "section": "variants",
+        "label": "包装 SKU",
+        "value": "SKU=NXE 03 006 03 004；pack=4 支/板；region=GLOBAL",
+        "status": "known",
+        "evidence_type": "official_spec",
+        "source_refs": [
+          {
+            "source_id": "src-neolix-edmax-finisher-productlist",
+            "locator": "official product list packaging column",
+            "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+            "title": "NEOLIX official product list",
+            "kind": "official_document",
+            "kind_label": "官方文档"
+          }
+        ],
+        "code": null,
+        "qualifier": null,
+        "scope": "sku",
+        "legacy_section": "variants",
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-03-004",
+        "scope_type": "sku",
+        "applies_to": [
+          "sku.neolix-edmax-finisher.nxe-03-006-03-004"
+        ],
+        "subject_binding": {
+          "method": "explicit_subject_binding",
+          "source_scope": "sku",
+          "rule": "No automatic inheritance to ancestor or descendant subjects."
+        }
+      }
+    ],
+    "sections": [
+      {
+        "key": "identity",
+        "label": "身份与定位",
+        "fact_ids": [
+          "fact.identity.product-line.neolix-edmax-finisher",
+          "fact.identity.summary.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.identity.product-line.neolix-edmax-finisher",
+            "section": "identity",
+            "label": "产品线归属",
+            "value": "NEOLIX",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_line",
+            "legacy_section": "identity",
+            "subject_id": "line.neolix",
+            "scope_type": "product_line",
+            "applies_to": [
+              "line.neolix"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_line",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+            "section": "identity",
+            "label": "身份综合记录",
+            "value": "NEOLIX SAS 的 EDMax Finisher，官方产品页、产品清单和 Brochure 可追溯。",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "identity",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 2
+        }
+      },
+      {
+        "key": "assets",
+        "label": "官方资料与图片",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "variants",
+        "label": "型号与包装",
+        "fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l21-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-02-004",
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l25-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-01-004",
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l31-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-03-004",
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l21-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-02-004",
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l25-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-01-004",
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l31-global",
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-03-004"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l21-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=21mm；market SKUs=NXE 03 010 02 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-30-04-30-4-l21-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-30-04-30-4-l21-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-02-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 010 02 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-02-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-010-02-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l25-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=25mm；market SKUs=NXE 03 010 01 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-30-04-30-4-l25-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-30-04-30-4-l25-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-01-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 010 01 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-01-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-010-01-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l31-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=31mm；market SKUs=NXE 03 010 03 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-30-04-30-4-l31-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-30-04-30-4-l31-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-010-03-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 010 03 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-03-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-010-03-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l21-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=21mm；market SKUs=NXE 03 006 02 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-40-04-40-4-l21-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-40-04-40-4-l21-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-02-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 006 02 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-02-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-006-02-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l25-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=25mm；market SKUs=NXE 03 006 01 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-40-04-40-4-l25-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-40-04-40-4-l25-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-01-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 006 01 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-01-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-006-01-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l31-global",
+            "section": "variants",
+            "label": "精确器械身份",
+            "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=31mm；market SKUs=NXE 03 006 03 004（4 支/板）",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list row",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_variant",
+            "legacy_section": "variants",
+            "subject_id": "variant.neolix-finisher-40-04-40-4-l31-global",
+            "scope_type": "product_variant",
+            "applies_to": [
+              "variant.neolix-finisher-40-04-40-4-l31-global"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_variant",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.sku.neolix-edmax-finisher.nxe-03-006-03-004",
+            "section": "variants",
+            "label": "包装 SKU",
+            "value": "SKU=NXE 03 006 03 004；pack=4 支/板；region=GLOBAL",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-productlist",
+                "locator": "official product list packaging column",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+                "title": "NEOLIX official product list",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "sku",
+            "legacy_section": "variants",
+            "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-03-004",
+            "scope_type": "sku",
+            "applies_to": [
+              "sku.neolix-edmax-finisher.nxe-03-006-03-004"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "sku",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 12
+        }
+      },
+      {
+        "key": "geometry",
+        "label": "几何形态",
+        "fact_ids": [
+          "fact.geometry.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.geometry.neolix-edmax-finisher",
+            "section": "geometry",
+            "label": "几何形态",
+            "value": "30/.04、40/.04；长度 21/25/31 mm；非矩形可变平行四边形截面",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "geometry",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "material",
+        "label": "材料与相态",
+        "fact_ids": [
+          "fact.material.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.material.neolix-edmax-finisher",
+            "section": "material",
+            "label": "材料",
+            "value": "镍钛合金",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "material",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "manufacturing",
+        "label": "制造工艺",
+        "fact_ids": [
+          "fact.manufacturing.neolix-edmax-finisher",
+          "fact.manufacturing.regulatory.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+            "section": "manufacturing",
+            "label": "制造工艺",
+            "value": "EDM 电火花加工；劈裂刃概念",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "manufacturing",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          },
+          {
+            "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+            "section": "manufacturing",
+            "label": "法规身份",
+            "value": "CE 0459；Class IIa 医疗器械；NEOLIX SAS 为法定制造商。",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "manufacturing",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 2
+        }
+      },
+      {
+        "key": "motion_parameters",
+        "label": "运动与参数",
+        "fact_ids": [
+          "fact.motion_parameters.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+            "section": "motion_parameters",
+            "label": "运动与参数",
+            "value": "连续旋转；500 rpm；扭矩上限 1.5 N·cm",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "motion_parameters",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "clinical_sequence",
+        "label": "临床序列",
+        "fact_ids": [
+          "fact.clinical_sequence.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+            "section": "clinical_sequence",
+            "label": "临床序列",
+            "value": "冠向下；轻啄和壁刷动作；持续冲洗；遇阻力停止。",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "clinical_sequence",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "lifecycle",
+        "label": "生命周期",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "prior_problem",
+        "label": "先前问题",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "problem_discovery",
+        "label": "问题发现",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "landscape",
+        "label": "行业背景",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "design_intent",
+        "label": "设计目的",
+        "fact_ids": [
+          "fact.design_intent.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.design_intent.neolix-edmax-finisher",
+            "section": "design_intent",
+            "label": "设计目的",
+            "value": "官方定位为完成锉：30/.04 与 40/.04 用于大根管的最终完成。",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "design_intent",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "rd_iteration",
+        "label": "研发迭代",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "performance_evidence",
+        "label": "性能证据",
+        "fact_ids": [
+          "fact.performance_evidence.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+            "section": "performance_evidence",
+            "label": "厂家性能宣称",
+            "value": "官方 Brochure 宣称高抗折、高切削效率、保持根管解剖、抗螺丝效应、优异柔韧性；这些是厂家宣称，未升级为独立性能结论。",
+            "status": "known",
+            "evidence_type": "manufacturer_claim",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "performance_evidence",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "known": 1
+        }
+      },
+      {
+        "key": "market",
+        "label": "市场与供货",
+        "fact_ids": [
+          "fact.market.neolix-edmax-finisher"
+        ],
+        "facts": [
+          {
+            "fact_id": "fact.market.neolix-edmax-finisher",
+            "section": "market",
+            "label": "中国状态",
+            "value": "NEOLIX 官方店面向欧盟销售；中国大陆注册、在售和代理商未核验。",
+            "status": "unknown",
+            "evidence_type": "unknown_gap",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "market",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ],
+        "assets": [],
+        "status_counts": {
+          "unknown": 1
+        }
+      },
+      {
+        "key": "relations",
+        "label": "主体关系",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "evolution",
+        "label": "演进脉络",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      },
+      {
+        "key": "gaps",
+        "label": "未知与缺口",
+        "fact_ids": [],
+        "facts": [],
+        "assets": [],
+        "status_counts": {}
+      }
+    ],
+    "projection_facets": [
+      {
+        "facet_id": "facet.official-dims.neolix-edmax-finisher.motion_mode.continuous_rotation",
+        "axis": "motion_mode",
+        "value": "continuous_rotation",
+        "label": "continuous_rotation",
+        "fact_ids": [
+          "fact.motion_parameters.neolix-edmax-finisher"
+        ],
+        "subject_ids": [
+          "family.neolix-edmax-finisher"
+        ],
+        "fact_scope_rule": "The facet belongs only to the explicitly listed subjects; it does not propagate to their product family or variants.",
+        "axis_label": "运动方式",
+        "status": "known",
+        "source_url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+        "locator": "official source",
+        "facts": [
+          {
+            "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+            "section": "motion_parameters",
+            "label": "运动与参数",
+            "value": "连续旋转；500 rpm；扭矩上限 1.5 N·cm",
+            "status": "known",
+            "evidence_type": "official_spec",
+            "source_refs": [
+              {
+                "source_id": "src-neolix-edmax-finisher-page",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+                "title": "EDMax Finisher official product page",
+                "kind": "official_page",
+                "kind_label": "官方产品页"
+              },
+              {
+                "source_id": "src-neolix-edmax-finisher-brochure",
+                "locator": "official source",
+                "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+                "title": "NEOLIX official brochure EN",
+                "kind": "official_document",
+                "kind_label": "官方文档"
+              }
+            ],
+            "code": null,
+            "qualifier": null,
+            "scope": "product_family",
+            "legacy_section": "motion_parameters",
+            "subject_id": "family.neolix-edmax-finisher",
+            "scope_type": "product_family",
+            "applies_to": [
+              "family.neolix-edmax-finisher"
+            ],
+            "subject_binding": {
+              "method": "explicit_subject_binding",
+              "source_scope": "product_family",
+              "rule": "No automatic inheritance to ancestor or descendant subjects."
+            }
+          }
+        ]
+      }
+    ],
+    "gaps": [
+      {
+        "gap_id": "gap.neolix-edmax-finisher.china-market",
+        "question": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+        "needed_source": "中国监管注册信息、授权代理或公开卖家商品页",
+        "related_section": "market",
+        "status": "open",
+        "related_subject_ids": [
+          "family.neolix-edmax-finisher"
+        ]
+      },
+      {
+        "gap_id": "gap.neolix-edmax-finisher.independent-evidence",
+        "question": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+        "needed_source": "独立研究原文与 DOI",
+        "related_section": "performance_evidence",
+        "status": "open",
+        "related_subject_ids": [
+          "family.neolix-edmax-finisher"
+        ]
+      }
+    ],
+    "subjects": [
+      {
+        "subject_id": "manufacturer.neolix",
+        "subject_type": "manufacturer",
+        "parent_subject_id": null,
+        "label": "NEOLIX SAS",
+        "identity_status": "known",
+        "supporting_fact_ids": [],
+        "source_manufacturer_key": "neolix"
+      },
+      {
+        "subject_id": "line.neolix",
+        "subject_type": "product_line",
+        "parent_subject_id": "manufacturer.neolix",
+        "label": "NEOLIX",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.identity.product-line.neolix-edmax-finisher"
+        ]
+      },
+      {
+        "subject_id": "family.neolix-edmax-finisher",
+        "subject_type": "product_family",
+        "parent_subject_id": "line.neolix",
+        "label": "EDMax Finisher",
+        "identity_status": "known",
+        "supporting_fact_ids": [],
+        "package_id": "neolix-edmax-finisher"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l21-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 30/.04 21 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l21-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 30/.04",
+          "tip_size": 30,
+          "taper": 0.04,
+          "length_mm": 21,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-02-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-30-04-30-4-l21-global",
+        "label": "NXE 03 010 02 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-02-004"
+        ],
+        "manufacturer_sku": "NXE 03 010 02 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-30-04-30-4-l21-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l25-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 30/.04 25 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l25-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 30/.04",
+          "tip_size": 30,
+          "taper": 0.04,
+          "length_mm": 25,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-01-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-30-04-30-4-l25-global",
+        "label": "NXE 03 010 01 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-01-004"
+        ],
+        "manufacturer_sku": "NXE 03 010 01 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-30-04-30-4-l25-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-30-04-30-4-l31-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 30/.04 31 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l31-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 30/.04",
+          "tip_size": 30,
+          "taper": 0.04,
+          "length_mm": 31,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-010-03-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-30-04-30-4-l31-global",
+        "label": "NXE 03 010 03 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-010-03-004"
+        ],
+        "manufacturer_sku": "NXE 03 010 03 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-30-04-30-4-l31-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l21-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 40/.04 21 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l21-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 40/.04",
+          "tip_size": 40,
+          "taper": 0.04,
+          "length_mm": 21,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-02-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-40-04-40-4-l21-global",
+        "label": "NXE 03 006 02 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-02-004"
+        ],
+        "manufacturer_sku": "NXE 03 006 02 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-40-04-40-4-l21-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l25-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 40/.04 25 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l25-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 40/.04",
+          "tip_size": 40,
+          "taper": 0.04,
+          "length_mm": 25,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-01-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-40-04-40-4-l25-global",
+        "label": "NXE 03 006 01 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-01-004"
+        ],
+        "manufacturer_sku": "NXE 03 006 01 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-40-04-40-4-l25-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      },
+      {
+        "subject_id": "variant.neolix-finisher-40-04-40-4-l31-global",
+        "subject_type": "product_variant",
+        "parent_subject_id": "family.neolix-edmax-finisher",
+        "label": "Finisher 40/.04 31 mm",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l31-global"
+        ],
+        "identity_attributes": {
+          "size_label": "Finisher 40/.04",
+          "tip_size": 40,
+          "taper": 0.04,
+          "length_mm": 31,
+          "region": "GLOBAL",
+          "pack_quantities": [
+            4
+          ]
+        }
+      },
+      {
+        "subject_id": "sku.neolix-edmax-finisher.nxe-03-006-03-004",
+        "subject_type": "sku",
+        "parent_subject_id": "variant.neolix-finisher-40-04-40-4-l31-global",
+        "label": "NXE 03 006 03 004",
+        "identity_status": "known",
+        "supporting_fact_ids": [
+          "fact.sku.neolix-edmax-finisher.nxe-03-006-03-004"
+        ],
+        "manufacturer_sku": "NXE 03 006 03 004",
+        "related_variant_ids": [
+          "variant.neolix-finisher-40-04-40-4-l31-global"
+        ],
+        "pack_quantity": 4,
+        "region": "GLOBAL"
+      }
+    ],
+    "subject_graph": {
+      "root_subject_ids": [
+        "manufacturer.neolix"
+      ],
+      "family_subject_id": "family.neolix-edmax-finisher",
+      "rule": "manufacturer -> product_line -> product_family -> product_variant -> sku; sources and gaps attach to the subject they describe."
+    },
+    "quality_metrics": {
+      "subject_count": 15,
+      "subject_counts": {
+        "manufacturer": 1,
+        "product_family": 1,
+        "product_line": 1,
+        "product_variant": 6,
+        "sku": 6
+      },
+      "raw_fact_count": 23,
+      "deduped_fact_count": 23,
+      "substantive_product_fact_count": 10,
+      "role_specific_fact_count": 12,
+      "family_level_fact_count": 10,
+      "context_fact_count": 0,
+      "sequence_fact_count": 0,
+      "market_observation_fact_count": 0,
+      "variant_record_count": 0,
+      "sku_count": 6,
+      "role_count": 0,
+      "sequence_count": 0,
+      "sequence_step_count": 0,
+      "facts_with_source_count": 23,
+      "facts_with_claim_count": 0,
+      "unknown_fact_count": 1,
+      "conflict_fact_count": 0,
+      "projection_reference_fact_count": 0,
+      "answered_section_count": 9,
+      "answered_sections": [
+        "identity",
+        "variants",
+        "geometry",
+        "material",
+        "manufacturing",
+        "motion_parameters",
+        "clinical_sequence",
+        "design_intent",
+        "performance_evidence"
+      ],
+      "unresolved_sections": [
+        "assets",
+        "lifecycle",
+        "prior_problem",
+        "problem_discovery",
+        "landscape",
+        "rd_iteration",
+        "market",
+        "relations",
+        "evolution",
+        "gaps"
+      ],
+      "legacy_default_family_binding_count": 0,
+      "counting_note": "Variant rows are identity coverage, not design evidence. Substantive product facts exclude SKU, packaging, price, availability and projection tokens."
+    },
+    "status_counts": {
+      "unknown": 1,
+      "known": 22
+    },
+    "coverage": {
+      "known": 22,
+      "inferred": 0,
+      "unknown": 1,
+      "conflict": 0,
+      "total": 23
+    },
+    "unit_count": 6,
+    "unit_file": "data/packages/neolix-edmax-finisher.json"
+  },
+  "units": [
+    {
+      "unit_id": "unit.neolix-finisher-30-04-30-4-l21-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 30/.04 21 mm",
+        "model_name": "Finisher 30/.04 21 mm",
+        "size_label": "Finisher 30/.04",
+        "tip_size": 30,
+        "taper": 0.04,
+        "length_mm": 21,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l21-global",
+          "subject_id": "variant.neolix-finisher-30-04-30-4-l21-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=21mm；market SKUs=NXE 03 010 02 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-010-02-004",
+          "manufacturer_sku": "NXE 03 010 02 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    },
+    {
+      "unit_id": "unit.neolix-finisher-30-04-30-4-l25-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 30/.04 25 mm",
+        "model_name": "Finisher 30/.04 25 mm",
+        "size_label": "Finisher 30/.04",
+        "tip_size": 30,
+        "taper": 0.04,
+        "length_mm": 25,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l25-global",
+          "subject_id": "variant.neolix-finisher-30-04-30-4-l25-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=25mm；market SKUs=NXE 03 010 01 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-010-01-004",
+          "manufacturer_sku": "NXE 03 010 01 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    },
+    {
+      "unit_id": "unit.neolix-finisher-30-04-30-4-l31-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 30/.04 31 mm",
+        "model_name": "Finisher 30/.04 31 mm",
+        "size_label": "Finisher 30/.04",
+        "tip_size": 30,
+        "taper": 0.04,
+        "length_mm": 31,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-30-04-30-4-l31-global",
+          "subject_id": "variant.neolix-finisher-30-04-30-4-l31-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 30/.04；tip=30；taper=0.04；length=31mm；market SKUs=NXE 03 010 03 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-010-03-004",
+          "manufacturer_sku": "NXE 03 010 03 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    },
+    {
+      "unit_id": "unit.neolix-finisher-40-04-40-4-l21-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 40/.04 21 mm",
+        "model_name": "Finisher 40/.04 21 mm",
+        "size_label": "Finisher 40/.04",
+        "tip_size": 40,
+        "taper": 0.04,
+        "length_mm": 21,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l21-global",
+          "subject_id": "variant.neolix-finisher-40-04-40-4-l21-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=21mm；market SKUs=NXE 03 006 02 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-006-02-004",
+          "manufacturer_sku": "NXE 03 006 02 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    },
+    {
+      "unit_id": "unit.neolix-finisher-40-04-40-4-l25-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 40/.04 25 mm",
+        "model_name": "Finisher 40/.04 25 mm",
+        "size_label": "Finisher 40/.04",
+        "tip_size": 40,
+        "taper": 0.04,
+        "length_mm": 25,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l25-global",
+          "subject_id": "variant.neolix-finisher-40-04-40-4-l25-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=25mm；market SKUs=NXE 03 006 01 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-006-01-004",
+          "manufacturer_sku": "NXE 03 006 01 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    },
+    {
+      "unit_id": "unit.neolix-finisher-40-04-40-4-l31-global",
+      "package_id": "neolix-edmax-finisher",
+      "identity": {
+        "manufacturer_id": "manufacturer.neolix",
+        "manufacturer_name": "NEOLIX SAS",
+        "brand_id": null,
+        "brand_name": null,
+        "product_line_id": "line.neolix",
+        "product_line_name": "NEOLIX",
+        "product_family_id": "family.neolix-edmax-finisher",
+        "product_family_name": "EDMax Finisher",
+        "generation": null,
+        "variant_label": "Finisher 40/.04 31 mm",
+        "model_name": "Finisher 40/.04 31 mm",
+        "size_label": "Finisher 40/.04",
+        "tip_size": 40,
+        "taper": 0.04,
+        "length_mm": 31,
+        "region": "GLOBAL",
+        "pack_quantities": [
+          4
+        ],
+        "identity_status": "known"
+      },
+      "facts": [
+        {
+          "fact_id": "fact.variant.identity.variant.neolix-finisher-40-04-40-4-l31-global",
+          "subject_id": "variant.neolix-finisher-40-04-40-4-l31-global",
+          "block": "identity",
+          "field": "variants",
+          "label": "精确器械身份",
+          "value": "model=Finisher 40/.04；tip=40；taper=0.04；length=31mm；market SKUs=NXE 03 006 03 004（4 支/板）",
+          "status": "known",
+          "scope": "product_variant",
+          "scope_type": "instrument_unit",
+          "claim_kind": null,
+          "qualifier": null,
+          "source_refs": [
+            {
+              "source_id": "src-neolix-edmax-finisher-productlist",
+              "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+              "title": "NEOLIX official product list",
+              "source_type": "official_document",
+              "publisher": null,
+              "accessed_at": null,
+              "published_at": null,
+              "language": null,
+              "region": null,
+              "excerpt": null,
+              "content_hash": null,
+              "locator": "official product list row",
+              "archive_path": null,
+              "claim_id": null,
+              "claim_field_path": null,
+              "claim_original_value": null,
+              "product_version": null,
+              "access_state": null
+            }
+          ]
+        }
+      ],
+      "assets": [
+        {
+          "asset_id": "asset-page.neolix-edmax-finisher",
+          "type": "official_page",
+          "title": "EDMax Finisher official product page",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-page",
+          "url": "https://www.neolix.eu/en/refill/41-edmax-finisher.html",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-page.html",
+          "sha256": "bc9abb39b932301af0e4bf5bc693cfee6ddfed00a9e3e1192bc1daf5178a705c",
+          "locator": "official product page"
+        },
+        {
+          "asset_id": "asset-image.neolix-edmax-finisher",
+          "type": "product_image",
+          "title": "EDMax Finisher official product image",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-image",
+          "url": "https://www.neolix.eu/150-large_default/edmax-finisher.jpg",
+          "local_path": "source-archive/product-packages/neolix/edmax-finisher-product.jpg",
+          "sha256": "99a7a1ae9c8b095cc236be7b2ea032c15492982f79c855f382af88956edfe4b8",
+          "locator": "official product image",
+          "local_url": "assets/edmax-finisher-product.jpg"
+        },
+        {
+          "asset_id": "asset-productlist.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official product list",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-productlist",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/ListeEDMax.pdf",
+          "local_path": "source-archive/product-packages/neolix/ListeEDMax.pdf",
+          "sha256": "ec6b1eb1dd0f997b97e0c4445c6771b2df90260d050bfed13ccbc564c1a9ddf2",
+          "locator": "official product list",
+          "local_url": "assets/ListeEDMax.pdf"
+        },
+        {
+          "asset_id": "asset-brochure.neolix-edmax-finisher",
+          "type": "official_document",
+          "title": "NEOLIX official brochure EN",
+          "scope": "product_family",
+          "source_id": "src-neolix-edmax-finisher-brochure",
+          "url": "https://www.neolix.eu/themes/neo/assets/img/pdf/flyer/BrochureEDMax_EN.pdf",
+          "local_path": "source-archive/product-packages/neolix/BrochureEDMax_EN.pdf",
+          "sha256": "ec601c1dadca1fea0df179773f40277b8c1aa28fa50bcfde276b061d4ff3529d",
+          "locator": "official brochure",
+          "local_url": "assets/BrochureEDMax_EN.pdf"
+        }
+      ],
+      "shared_context_refs": [
+        {
+          "fact_id": "fact.identity.summary.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "identity",
+          "label": "身份综合记录",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.design_intent.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "design_intent",
+          "label": "设计目的",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.motion_parameters.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "motion_parameters",
+          "label": "运动与参数",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.geometry.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "geometry",
+          "label": "几何形态",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.material.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "material",
+          "label": "材料",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "制造工艺",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.clinical_sequence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "clinical_sequence",
+          "label": "临床序列",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.manufacturing.regulatory.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "manufacturing",
+          "label": "法规身份",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "fact.performance_evidence.neolix-edmax-finisher",
+          "scope_type": "product_family",
+          "section": "performance_evidence",
+          "label": "厂家性能宣称",
+          "why": "系列级上下文；它可能解释这一根的来源或设计背景，但不能自动升级为这一根已核验的精确规格。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.china-market",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "这一系列是否有可核验的中国大陆注册、在售、价格和代理商？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        },
+        {
+          "fact_id": "gap.neolix-edmax-finisher.independent-evidence",
+          "scope_type": "product_family",
+          "section": "gaps",
+          "label": "官方 Brochure 的性能宣称是否有独立同行评议研究支持？",
+          "why": "系列级资料缺口；它描述整个系列还缺什么证据，不自动成为这一根独有的待补事实。"
+        }
+      ],
+      "clinical_role_assignments": [],
+      "market_skus": [
+        {
+          "sku_id": "sku.neolix-edmax-finisher.nxe-03-006-03-004",
+          "manufacturer_sku": "NXE 03 006 03 004",
+          "seller_sku": null,
+          "pack_quantity": 4,
+          "region": "GLOBAL",
+          "price_observations": [],
+          "availability_observations": []
+        }
+      ],
+      "gaps": [
+        {
+          "gap_id": "gap.unit.market.price",
+          "question": "这一精确型号是否有可绑定 SKU、包装、卖家和时间的公开价格观察？",
+          "needed_source": "卖家公开商品页、公开报价或采购凭证",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.identity.brand",
+          "question": "这一精确型号的独立品牌主体是否已经核验？",
+          "needed_source": "厂家品牌资料、监管注册信息或授权代理资料",
+          "related_section": "identity",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.market.availability",
+          "question": "这一精确型号当前是否有可核验的供货状态？",
+          "needed_source": "卖家库存页、厂家或授权代理供货说明",
+          "related_section": "market",
+          "status": "open"
+        },
+        {
+          "gap_id": "gap.unit.relations",
+          "question": "这一精确型号与前后代、同序列替代步骤的关系是否有直接证据？",
+          "needed_source": "官方产品目录、序列文档、换代或停售通知",
+          "related_section": "relations",
+          "status": "open"
+        }
+      ],
+      "audit": {
+        "fact_count": 1,
+        "known_fact_count": 1,
+        "unknown_fact_count": 0,
+        "conflict_fact_count": 0,
+        "source_count": 4,
+        "has_product_image": true,
+        "has_official_document": true,
+        "open_gap_count": 4,
+        "status": "partial"
+      }
+    }
+  ]
+}
